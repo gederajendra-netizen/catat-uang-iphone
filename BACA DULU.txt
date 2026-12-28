@@ -1,0 +1,19 @@
+CARA MEMASANG CATAT UANG DI IPHONE
+
+1. Ekstrak file ZIP ini di laptop.
+2. Di github.com klik + > New repository. Nama: catat-uang-iphone. Pilih PUBLIC.
+   Buat repository baru. Jangan mengubah repository Android menjadi Public,
+   karena di sana ada kunci aplikasinya.
+3. Klik "uploading an existing file", seret semua isi folder ini, lalu Commit changes.
+4. Buka Settings > Pages. Pada bagian Branch pilih main dan / (root), lalu Save.
+5. Tunggu 1-2 menit, muat ulang halaman itu. Alamat aplikasinya akan muncul di atas.
+6. Buka alamat itu di iPhone memakai Safari.
+7. Ketuk tombol Bagikan > Tambah ke Layar Utama.
+   Kalau ada pilihan "Buka sebagai Aplikasi Web", biarkan menyala.
+8. Buka Catat Uang dari ikon di Layar Utama, baru mulai mencatat.
+
+Yang Public hanya kode aplikasinya. Catatanmu tersimpan di iPhone dan tidak ikut terunggah.
+Jangan mengunggah file cadangan ke repository ini.
+
+Menghapus ikon aplikasinya dari iPhone ikut menghapus catatannya.
+Simpan cadangan secara berkala lewat Anggaran > Simpan cadangan.
